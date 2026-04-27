@@ -1,0 +1,121 @@
+ID_Transacao,ID_Cliente,Data_Hora,Tipo_Atividade,Produto,Valor
+1,101,2026-04-25 08:15:00,Visualizacao,Camiseta Oversized,0.0
+2,102,2026-04-25 08:30:00,Carrinho,Calça Chino,0.0
+3,103,2026-04-25 08:45:00,Compra,Calça Chino,68.33
+4,104,2026-04-25 09:00:00,Compra,Tênis Casual,159.09
+5,105,2026-04-25 09:15:00,Compra,Tênis Casual,225.64
+6,106,2026-04-25 09:30:00,Visualizacao,Calça Jeans Skinny,0.0
+7,107,2026-04-25 09:45:00,Visualizacao,Sandália Feminina,0.0
+8,108,2026-04-25 10:00:00,Compra,Jaqueta Jeans,299.06
+9,109,2026-04-25 10:15:00,Visualizacao,Relógio Digital,0.0
+10,110,2026-04-25 10:30:00,Carrinho,Jaqueta Jeans,0.0
+11,111,2026-04-25 10:45:00,Visualizacao,Vestido Floral,0.0
+12,112,2026-04-25 11:00:00,Visualizacao,Tênis Casual,0.0
+13,113,2026-04-25 11:15:00,Visualizacao,Calça Chino,0.0
+14,114,2026-04-25 11:30:00,Visualizacao,Bolsa Tote,0.0
+15,115,2026-04-25 11:45:00,Visualizacao,Tênis Casual,0.0
+16,116,2026-04-25 12:00:00,Compra,Blusa Básica,216.58
+17,117,2026-04-25 12:15:00,Visualizacao,Blusa Básica,0.0
+18,118,2026-04-25 12:30:00,Compra,Sandália Feminina,115.32
+19,119,2026-04-25 12:45:00,Visualizacao,Bolsa Tote,0.0
+20,120,2026-04-25 13:00:00,Visualizacao,Vestido Floral,0.0
+21,121,2026-04-25 13:15:00,Compra,Blusa Básica,170.47
+22,122,2026-04-25 13:30:00,Visualizacao,Camiseta Oversized,0.0
+23,123,2026-04-25 13:45:00,Compra,Calça Jeans Skinny,88.04
+24,124,2026-04-25 14:00:00,Carrinho,Tênis Casual,0.0
+25,125,2026-04-25 14:15:00,Compra,Sandália Feminina,106.14
+26,126,2026-04-25 14:30:00,Compra,Camiseta Oversized,94.04
+27,127,2026-04-25 14:45:00,Visualizacao,Blusa Básica,0.0
+28,128,2026-04-25 15:00:00,Visualizacao,Camiseta Oversized,0.0
+29,129,2026-04-25 15:15:00,Visualizacao,Jaqueta Jeans,0.0
+30,130,2026-04-25 15:30:00,Visualizacao,Blusa Básica,0.0
+31,131,2026-04-25 15:45:00,Compra,Relógio Digital,271.9
+32,132,2026-04-25 16:00:00,Compra,Bota Couro,51.93
+33,133,2026-04-25 16:15:00,Carrinho,Tênis Casual,0.0
+34,134,2026-04-25 16:30:00,Compra,Tênis Casual,225.24
+35,135,2026-04-25 16:45:00,Compra,Óculos de Sol,100.0
+36,136,2026-04-25 17:00:00,Compra,Blusa Básica,120.18
+37,137,2026-04-25 17:15:00,Compra,Blusa Básica,264.43
+38,138,2026-04-25 17:30:00,Compra,Blusa Básica,202.15
+39,139,2026-04-25 17:45:00,Visualizacao,Óculos de Sol,0.0
+40,140,2026-04-25 18:00:00,Carrinho,Sandália Feminina,0.0
+41,141,2026-04-25 18:15:00,Carrinho,Blusa Básica,0.0
+42,142,2026-04-25 18:30:00,Visualizacao,Sandália Feminina,0.0
+43,143,2026-04-25 18:45:00,Carrinho,Tênis Casual,0.0
+44,144,2026-04-25 19:00:00,Compra,Vestido Floral,222.81
+45,145,2026-04-25 19:15:00,Compra,Blusa Básica,167.02
+46,146,2026-04-25 19:30:00,Visualizacao,Bolsa Tote,0.0
+47,147,2026-04-25 19:45:00,Visualizacao,Calça Chino,0.0
+48,148,2026-04-25 20:00:00,Compra,Bota Couro,189.07
+49,149,2026-04-25 20:15:00,Visualizacao,Camiseta Oversized,0.0
+50,150,2026-04-25 20:30:00,Visualizacao,Óculos de Sol,0.0
+51,151,2026-04-25 20:45:00,Compra,Bota Couro,272.26
+52,152,2026-04-25 21:00:00,Carrinho,Relógio Digital,0.0
+53,153,2026-04-25 21:15:00,Compra,Tênis Casual,276.12
+54,154,2026-04-25 21:30:00,Carrinho,Camiseta Oversized,0.0
+55,155,2026-04-25 21:45:00,Visualizacao,Calça Jeans Skinny,0.0
+56,156,2026-04-25 22:00:00,Visualizacao,Sandália Feminina,0.0
+57,157,2026-04-25 22:15:00,Visualizacao,Bota Couro,0.0
+58,158,2026-04-25 22:30:00,Visualizacao,Sandália Feminina,0.0
+59,159,2026-04-25 22:45:00,Carrinho,Camiseta Oversized,0.0
+60,160,2026-04-25 23:00:00,Visualizacao,Bota Couro,0.0
+61,161,2026-04-25 23:15:00,Visualizacao,Jaqueta Jeans,0.0
+62,162,2026-04-25 23:30:00,Compra,Sandália Feminina,86.44
+63,163,2026-04-25 23:45:00,Carrinho,Camiseta Oversized,0.0
+64,164,2026-04-26 00:00:00,Visualizacao,Vestido Floral,0.0
+65,165,2026-04-26 00:15:00,Visualizacao,Óculos de Sol,0.0
+66,166,2026-04-26 00:30:00,Visualizacao,Camiseta Oversized,0.0
+67,167,2026-04-26 00:45:00,Compra,Jaqueta Jeans,90.92
+68,168,2026-04-26 01:00:00,Compra,Blusa Básica,281.64
+69,169,2026-04-26 01:15:00,Visualizacao,Sandália Feminina,0.0
+70,170,2026-04-26 01:30:00,Carrinho,Tênis Casual,0.0
+71,171,2026-04-26 01:45:00,Compra,Camiseta Oversized,259.01
+72,172,2026-04-26 02:00:00,Carrinho,Blusa Básica,0.0
+73,173,2026-04-26 02:15:00,Carrinho,Calça Jeans Skinny,0.0
+74,174,2026-04-26 02:30:00,Visualizacao,Calça Jeans Skinny,0.0
+75,175,2026-04-26 02:45:00,Visualizacao,Vestido Floral,0.0
+76,176,2026-04-26 03:00:00,Compra,Bolsa Tote,210.37
+77,177,2026-04-26 03:15:00,Compra,Bolsa Tote,223.23
+78,178,2026-04-26 03:30:00,Compra,Tênis Casual,51.93
+79,179,2026-04-26 03:45:00,Visualizacao,Sandália Feminina,0.0
+80,180,2026-04-26 04:00:00,Visualizacao,Blusa Básica,0.0
+81,181,2026-04-26 04:15:00,Visualizacao,Tênis Casual,0.0
+82,182,2026-04-26 04:30:00,Carrinho,Óculos de Sol,0.0
+83,183,2026-04-26 04:45:00,Compra,Blusa Básica,63.25
+84,184,2026-04-26 05:00:00,Visualizacao,Camiseta Oversized,0.0
+85,185,2026-04-26 05:15:00,Compra,Óculos de Sol,226.27
+86,186,2026-04-26 05:30:00,Visualizacao,Camiseta Oversized,0.0
+87,187,2026-04-26 05:45:00,Visualizacao,Bota Couro,0.0
+88,188,2026-04-26 06:00:00,Visualizacao,Bolsa Tote,0.0
+89,189,2026-04-26 06:15:00,Visualizacao,Vestido Floral,0.0
+90,190,2026-04-26 06:30:00,Visualizacao,Vestido Floral,0.0
+91,191,2026-04-26 06:45:00,Visualizacao,Vestido Floral,0.0
+92,192,2026-04-26 07:00:00,Compra,Relógio Digital,176.35
+93,193,2026-04-26 07:15:00,Carrinho,Tênis Casual,0.0
+94,194,2026-04-26 07:30:00,Compra,Relógio Digital,140.67
+95,195,2026-04-26 07:45:00,Visualizacao,Camiseta Oversized,0.0
+96,196,2026-04-26 08:00:00,Compra,Sandália Feminina,143.79
+97,197,2026-04-26 08:15:00,Carrinho,Blusa Básica,0.0
+98,198,2026-04-26 08:30:00,Compra,Vestido Floral,61.51
+99,199,2026-04-26 08:45:00,Visualizacao,Sandália Feminina,0.0
+100,200,2026-04-26 09:00:00,Compra,Sandália Feminina,217.92
+101,201,2026-04-26 09:15:00,Visualizacao,Jaqueta Jeans,0.0
+102,202,2026-04-26 09:30:00,Compra,Bota Couro,191.57
+103,203,2026-04-26 09:45:00,Visualizacao,Calça Chino,0.0
+104,204,2026-04-26 10:00:00,Compra,Relógio Digital,172.08
+105,205,2026-04-26 10:15:00,Visualizacao,Bota Couro,0.0
+106,206,2026-04-26 10:30:00,Carrinho,Óculos de Sol,0.0
+107,207,2026-04-26 10:45:00,Visualizacao,Bolsa Tote,0.0
+108,208,2026-04-26 11:00:00,Carrinho,Calça Chino,0.0
+109,209,2026-04-26 11:15:00,Visualizacao,Calça Chino,0.0
+110,210,2026-04-26 11:30:00,Carrinho,Vestido Floral,0.0
+111,211,2026-04-26 11:45:00,Visualizacao,Relógio Digital,0.0
+112,212,2026-04-26 12:00:00,Compra,Camiseta Oversized,147.04
+113,213,2026-04-26 12:15:00,Compra,Relógio Digital,231.24
+114,214,2026-04-26 12:30:00,Visualizacao,Relógio Digital,0.0
+115,215,2026-04-26 12:45:00,Carrinho,Bolsa Tote,0.0
+116,216,2026-04-26 13:00:00,Compra,Bolsa Tote,63.99
+117,217,2026-04-26 13:15:00,Compra,Blusa Básica,268.23
+118,218,2026-04-26 13:30:00,Visualizacao,Blusa Básica,0.0
+119,219,2026-04-26 13:45:00,Compra,Bota Couro,247.21
+120,220,2026-04-26 14:00:00,Compra,Camiseta Oversized,203.72
